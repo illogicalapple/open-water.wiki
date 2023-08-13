@@ -2,13 +2,13 @@ _What about settings with different types? (boolean, string)_
 
 The settings scene is built with multiple submenus. Each submenu button (video, controls, sound, etc.) displays its corresponding submenu scene (**video_submenu.tscn, controls_submenu.tscn, sound_submenu.tscn**, etc.) which are embedded into the settings scene. These submenus contain their own relevant, individual settings.
 
-## Individual Settings
+# Individual Settings
 Individual settings are settings inside the submenu's that the user can change. For example, the FOV setting inside the **video_submenu.tscn** scene is an individual setting. 
 
 ![image](https://github.com/illogicalapple/raft-game/assets/80916557/4dfad214-8817-4081-abfd-40bbc382c7a6)
 
 
-### Default and Reset Values
+## Default and Reset Values
 Each individual setting has a default value and a reset value. 
 
 The **default value** is the value that the game starts with for that setting. For example, the FOV setting inside the **video_submenu.tscn** may start with the value 15. That value is always considered the default value for that individual setting for the entirety of the game. 
@@ -23,11 +23,11 @@ Each submenu has its own default button and reset button. These buttons reset th
 The settings menu has its own default and reset button. These buttons reset the values of **all individual settings inside all submenus** to their default/reset values.
 
 
-## Step-by-Step Guide to Adding your own Setting
+# Step-by-Step Guide to Adding your own Setting
 
-### Making a submenu:
+## Making a submenu:
 coming soon...
-### Making an individual setting inside a submenu:
+## Making an individual setting inside a submenu:
 
 Step 1: Duplicate an already existing setting in the scene tree and use it as the base for your new setting. 
 * This way, the default and reset values are already made and their signals are already connected to the appropriate function.
