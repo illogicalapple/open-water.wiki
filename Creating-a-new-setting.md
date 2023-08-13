@@ -5,6 +5,9 @@ The settings scene is built with multiple submenus. Each submenu button (video, 
 ## Individual Settings
 Individual settings are settings inside the submenu's that the user can change. For example, the FOV setting inside the **video_submenu.tscn** scene is an individual setting. 
 
+![image](https://github.com/illogicalapple/raft-game/assets/80916557/4dfad214-8817-4081-abfd-40bbc382c7a6)
+
+
 ### Default and Reset Values
 Each individual setting has a default value and a reset value. 
 
