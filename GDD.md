@@ -91,9 +91,9 @@ Initially just English.
 If this game is a success, later update with: Spanish, Romanian, Hungarian, etc.
 
 # Credit
-**Team Lead:** illogicalapple
-**Secondary Team Lead:** Arshvir
-**Music:** illogicalapple
-**3D Art:** Quhark
-**2D Art, Concepts:** Penguint, Unglued Bonsai
+**Team Lead:** illogicalapple  
+**Secondary Team Lead:** Arshvir  
+**Music:** illogicalapple  
+**3D Art:** Quhark  
+**2D Art, Concepts:** Penguint, Unglued Bonsai  
 **Code:** illogicalapple, Arshvir, R9_, M125
