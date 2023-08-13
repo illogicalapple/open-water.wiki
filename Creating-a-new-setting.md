@@ -1,3 +1,5 @@
+_What about settings with different types? (boolean, string)_
+
 The settings scene is built with multiple submenus. Each submenu button (video, controls, sound, etc.) displays its corresponding submenu scene (**video_submenu.tscn, controls_submenu.tscn, sound_submenu.tscn**, etc.) which are embedded into the settings scene. These submenus contain their own relevant, individual settings.
 
 ## Individual Settings
